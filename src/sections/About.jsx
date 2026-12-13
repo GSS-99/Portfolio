@@ -61,11 +61,10 @@ export default function About() {
         </p>
 
         <p>
-          I started my tech education with Dr. Angela Yu's Web Development
+          I started my tech education in 2026. First with Dr. Angela Yu's Web Development
           Bootcamp on Udemy, learning HTML, CSS, JavaScript, Node.js, and
           PostgreSQL. From there, I decided to expand my knowledge on the
-          frontend, diving deep into React, Next.js, Redux, React Router and
-          Vite.
+          frontend, diving deep into React, Next.js and Vite.
         </p>
 
         <p className="about_text">
