@@ -14,7 +14,7 @@ export default function ProjectCard({ title, description, image, link }) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Project details
+          Visit website
         </a>
       </div>
     </article>
