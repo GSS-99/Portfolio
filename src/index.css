@@ -1,0 +1,547 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@1,400&display=swap");
+
+/* ---------- Design tokens ---------- */
+:root {
+  --color-bg: #f7f6f4;
+  --color-heading: #222222;
+  --color-text: #555555;
+  --color-placeholder: #d9d9d9;
+  --color-card: #723d3d;
+  --color-card-hover: #5f3232;
+  --color-card-text: #ffffff;
+  --color-focus: #222222;
+
+  /* Zara-style pairing: light grotesk for text, Didone italic for display */
+  --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Playfair Display", "Didot", "Times New Roman", serif;
+
+  --page-max: 1150px;
+  --page-pad: 76px;
+  --radius: 8px;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* ---------- Page ---------- */
+.page {
+  position: relative; /* anchor for the top bar */
+  max-width: calc(var(--page-max) + var(--page-pad) * 2);
+  margin: 0 auto;
+  padding: 60px var(--page-pad) 100px;
+}
+
+/* ---------- Header ---------- */
+.header__name {
+  color: var(--color-heading);
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-heading);
+}
+
+.header__bio {
+  margin-top: 12px;
+  max-width: 1110px;
+  font-size: 1.25rem;
+  font-weight: 300;
+  line-height: 1.75;
+}
+
+/* ---------- Nav ---------- */
+.nav {
+  margin-top: 58px;
+}
+
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 16px 40px;
+}
+
+.nav__button {
+  background: none;
+  border: none;
+  padding: 6px 4px;
+  cursor: pointer;
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 1.375rem;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+    
+}
+
+.nav__button:hover {
+  color: var(--color-heading);
+}
+
+.nav__button--active {
+  color: var(--color-heading);
+  font-weight: 400;
+  border-bottom-color: var(--color-heading);
+}
+
+
+/* ---------- Section panel ---------- */
+.panel {
+  margin-top: 72px;
+}
+
+/* ---------- Projects ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+}
+
+.project__image {
+  aspect-ratio: 344 / 178;
+  background: var(--color-placeholder);
+  overflow: hidden;
+}
+
+.project__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project__card {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 20px 35px 22px;
+  background: var(--color-card);
+  border-radius: var(--radius);
+  color: var(--color-card-text);
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.4;
+  transition: background-color 0.15s ease;
+}
+
+.project:hover .project__card {
+  background: var(--color-card-hover);
+}
+
+.project__title {
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.project__description {
+  margin-top: 25px;
+}
+
+.project__details {
+  margin-top: auto;
+  padding-top: 24px;
+  align-self: flex-start;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project__details:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Placeholder sections ---------- */
+.placeholder {
+  padding: 60px 0;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+/* -------- About -------- */
+.about {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.about_text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
+  text-align: justify;
+  hyphens: auto;
+}
+.about_link{
+  text-decoration: none;
+  color: #222222;
+}
+.profile_picture {
+  width: 300px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+/* ---------- Top bar  ---------- */
+.topbar {
+  /* Sits on the same line as your name, in the top right corner */
+  position: absolute;
+  top: 60px; /* same as .page padding-top */
+  right: var(--page-pad);
+  height: 3rem; /* = name line height (2.5rem × 1.2), so links center on it */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px 40px;
+  font-size: 0.8125rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.topbar__role {
+  margin: 0;
+}
+
+.topbar__links {
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topbar__link {
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.topbar__link:hover {
+  color: var(--color-heading);
+  border-bottom-color: var(--color-heading);
+}
+
+@media (max-width: 640px) {
+  /* Phones: not enough room beside the name, so sit above it */
+  .topbar {
+    position: static;
+    height: auto;
+    margin-bottom: 24px;
+  }
+
+  .topbar__links {
+    gap: 24px;
+  }
+}
+/* ---------- Footer ---------- */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px 40px;
+  margin-top: 120px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-heading);
+  font-size: 0.8125rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.footer__copy {
+  margin: 0;
+}
+
+.footer__links {
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__link {
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.footer__link:hover {
+  color: var(--color-heading);
+  border-bottom-color: var(--color-heading);
+}
+
+@media (max-width: 640px) {
+  .footer {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    margin-top: 72px;
+  }
+
+  .footer__links {
+    gap: 24px;
+  }
+}
+
+/* ---------- Contact ---------- */
+.contact {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.contact__title {
+  color: var(--color-heading);
+  font-style: italic;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.contact__intro {
+  margin-top: 16px;
+  font-size: 1.25rem;
+  line-height: 1.75;
+}
+
+.contact__email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 48px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-heading);
+}
+
+.contact__email {
+  color: var(--color-heading);
+  font-size: 2rem;
+  text-decoration: none;
+  overflow-wrap: anywhere; /* long addresses wrap instead of overflowing on phones */
+}
+
+.contact__email:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.contact__copy {
+  margin-left: auto;
+  padding: 8px 16px;
+  background: none;
+  border: 1px solid var(--color-heading);
+  cursor: pointer;
+  color: var(--color-heading);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.contact__copy:hover {
+  background: var(--color-heading);
+  color: var(--color-bg);
+}
+
+.contact__links {
+  display: flex;
+  gap: 32px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.contact__link {
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.contact__link:hover {
+  color: var(--color-heading);
+  border-bottom-color: var(--color-heading);
+}
+
+/* Hidden visually but still read by screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --page-pad: 40px;
+  }
+
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .profile_picture {
+    width: 240px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --page-pad: 20px;
+  }
+
+  .page {
+    padding-top: 40px;
+  }
+
+  .header__name {
+    font-size: 2rem;
+    padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-heading);
+  }
+
+  .header__bio {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-align: justify;
+    hyphens:none;
+  }
+
+  .nav {
+    margin-top: 36px;
+  }
+
+  .nav__list {
+    justify-content: space-between;
+    gap: 8px 16px;
+  }
+
+  .nav__button {
+    font-size: 1rem;
+  }
+
+  .panel {
+    margin-top: 40px;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .project {
+    gap: 16px;
+  }
+
+  .project__card {
+    min-height: 180px;
+    padding: 20px 24px;
+  }
+
+  .about {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .profile_picture {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .about_text {
+    text-align: justify;
+    hyphens:none;
+  }
+
+  .contact__title {
+    font-size: 2rem;
+  }
+
+  .contact__intro {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  .contact__email-row {
+    margin-top: 32px;
+  }
+
+  .contact__email {
+    font-size: 1.375rem;
+  }
+
+  .contact__copy {
+    margin-left: 0;
+  }
+
+  .contact__links {
+    gap: 24px;
+  }
+}

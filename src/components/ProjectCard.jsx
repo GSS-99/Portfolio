@@ -1,0 +1,22 @@
+export default function ProjectCard({ title, description, image, link }) {
+  return (
+    <article className="project">
+      <div className="project__image">
+        {image && <img src={image} alt={`Screenshot of ${title}`} />}
+      </div>
+
+      <div className="project__card">
+        <h2 className="project__title">{title}</h2>
+        <p className="project__description">{description}</p>
+        <a
+          className="project__details"
+          href={link}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Project details
+        </a>
+      </div>
+    </article>
+  )
+}
