@@ -59,7 +59,8 @@ img {
 
 /* ---------- Page ---------- */
 .page {
-  position: relative; /* anchor for the top bar */
+  position: relative;
+  /* anchor for the top bar */
   max-width: calc(var(--page-max) + var(--page-pad) * 2);
   margin: 0 auto;
   padding: 60px var(--page-pad) 100px;
@@ -110,7 +111,7 @@ img {
   transition:
     color 0.15s ease,
     border-color 0.15s ease;
-    
+
 }
 
 .nav__button:hover {
@@ -180,6 +181,7 @@ img {
 .project__description {
   margin-top: 25px;
   text-align: justify;
+  hyphens: auto;
 }
 
 .project__details {
@@ -210,6 +212,7 @@ img {
   max-width: 1000px;
   margin: 0 auto;
 }
+
 .about_text {
   display: flex;
   flex-direction: column;
@@ -218,10 +221,12 @@ img {
   text-align: justify;
   hyphens: auto;
 }
-.about_link{
+
+.about_link {
   text-decoration: none;
   color: #222222;
 }
+
 .profile_picture {
   width: 300px;
   aspect-ratio: 1;
@@ -229,13 +234,14 @@ img {
   flex-shrink: 0;
   border-radius: 8px;
 }
+
 /* ---------- Top bar  ---------- */
 .topbar {
-  
+
   position: absolute;
-  top: 60px; 
+  top: 60px;
   right: var(--page-pad);
-  height: 3rem; 
+  height: 3rem;
   display: flex;
   justify-content: flex-end;
   align-items: center;
@@ -273,6 +279,7 @@ img {
 }
 
 @media (max-width: 640px) {
+
   /* Phones: not enough room beside the name, so sit above it */
   .topbar {
     position: static;
@@ -284,6 +291,7 @@ img {
     gap: 24px;
   }
 }
+
 /* ---------- Footer ---------- */
 .footer {
   display: flex;
@@ -370,7 +378,8 @@ img {
   color: var(--color-heading);
   font-size: 2rem;
   text-decoration: none;
-  overflow-wrap: anywhere; /* long addresses wrap instead of overflowing on phones */
+  overflow-wrap: anywhere;
+  /* long addresses wrap instead of overflowing on phones */
 }
 
 .contact__email:hover {
@@ -464,14 +473,14 @@ img {
   .header__name {
     font-size: 2rem;
     padding-bottom: 16px;
-  border-bottom: 1px solid var(--color-heading);
+    border-bottom: 1px solid var(--color-heading);
   }
 
   .header__bio {
     font-size: 1.0625rem;
     line-height: 1.6;
     text-align: justify;
-    hyphens:none;
+    hyphens: none;
   }
 
   .nav {
@@ -493,11 +502,18 @@ img {
 
   .projects {
     grid-template-columns: 1fr;
-    gap: 48px;
+    gap: 24px;
+    /* space above the line */
   }
 
   .project {
     gap: 16px;
+  }
+
+  .project+.project {
+    border-top: 1px solid #000;
+    padding-top: 24px;
+    /* space below the line */
   }
 
   .project__card {
@@ -517,7 +533,7 @@ img {
 
   .about_text {
     text-align: justify;
-    hyphens:none;
+    hyphens: none;
   }
 
   .contact__title {
