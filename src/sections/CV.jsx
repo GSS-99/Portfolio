@@ -1,7 +1,12 @@
 export default function CV() {
   return (
     <div className="placeholder">
-      <p>CV section — build this out next.</p>
+      <a className="contact__copy"
+  href="/CV-Gonzalo_Salas.pdf"
+  download="CV-Gonzalo_Salas.pdf"
+>
+  Download CV
+</a>
     </div>
   )
 }

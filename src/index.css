@@ -10,8 +10,6 @@
   --color-card-hover: #5f3232;
   --color-card-text: #ffffff;
   --color-focus: #222222;
-
-  /* Zara-style pairing: light grotesk for text, Didone italic for display */
   --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-display: "Playfair Display", "Didot", "Times New Roman", serif;
 
@@ -228,9 +226,10 @@ img {
 }
 
 .profile_picture {
+  align-self: flex-start;
   width: 300px;
   aspect-ratio: 1;
-  object-fit: cover;
+  object-fit:cover;
   flex-shrink: 0;
   border-radius: 8px;
 }

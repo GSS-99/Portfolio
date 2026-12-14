@@ -5,7 +5,7 @@ I built it with React and Vite as a single page with tabbed sections, a clean ed
 - 
 **Projects**: cards for each project with a screenshot, description, tech stack, and links to the live site and the repository
 - 
-**CV**: coming soon
+**CV**: dowloadable pdf button
 - 
 **About**: my background, from filmmaking in Spain to hospitality in Denmark to web development
 - 
@@ -105,7 +105,7 @@ portfolio/
         
 └── links.js       # Email and social links
 ```
-To add a new section, create a component in `src/sections/` and add one line to the `SECTIONS` list in `App.jsx`.
+
 ## What I learned
 - 
 Splitting a page into reusable React components and passing data through props
