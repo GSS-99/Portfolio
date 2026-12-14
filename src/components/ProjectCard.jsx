@@ -1,4 +1,4 @@
-export default function ProjectCard({ title, description, image, link }) {
+export default function ProjectCard({ title, description, techStack, image, link }) {
   return (
     <article className="project">
       <div className="project__image">
@@ -8,6 +8,7 @@ export default function ProjectCard({ title, description, image, link }) {
       <div className="project__card">
         <h2 className="project__title">{title}</h2>
         <p className="project__description">{description}</p>
+        <p className="project__description">{techStack}</p>
         <a
           className="project__details"
           href={link}
