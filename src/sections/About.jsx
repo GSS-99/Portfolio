@@ -64,7 +64,16 @@ export default function About() {
           I started my tech education in 2026. First with Dr. Angela Yu's Web Development
           Bootcamp on Udemy, learning HTML, CSS, JavaScript, Node.js, and
           PostgreSQL. From there, I decided to expand my knowledge on the
-          frontend, diving deep into React, Next.js and Vite.
+          frontend, diving deep into React, Next.js and Vite. Along the way, I built small
+          learning projects to practice each step, which you can explore on my <a
+            className="about_link"
+            href="https://codesandbox.io/u/gss-99"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CodeSandbox profile
+          </a>
+          .
         </p>
 
         <p className="about_text">

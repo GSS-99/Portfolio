@@ -3,6 +3,7 @@ export const email = "gonzalosalas99@icloud.com";
 export const links = [
   { label: "GitHub", href: "https://github.com/GSS-99" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/gonzalosalaslink/" },
+  { label: "CodeSandbox", href: "https://codesandbox.io/u/gss-99" },
   { label: "Email", href: "mailto:gonzalosalas99@icloud.com" },
 ];
 
