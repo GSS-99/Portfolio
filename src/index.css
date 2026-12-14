@@ -179,6 +179,8 @@ img {
 
 .project__description {
   margin-top: 25px;
+  hyphens: auto;
+  text-align: justify;
 }
 
 .project__details {
@@ -230,11 +232,11 @@ img {
 }
 /* ---------- Top bar  ---------- */
 .topbar {
-  /* Sits on the same line as your name, in the top right corner */
+  
   position: absolute;
-  top: 60px; /* same as .page padding-top */
+  top: 60px; 
   right: var(--page-pad);
-  height: 3rem; /* = name line height (2.5rem × 1.2), so links center on it */
+  height: 3rem; 
   display: flex;
   justify-content: flex-end;
   align-items: center;
