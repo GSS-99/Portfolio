@@ -1,4 +1,4 @@
-export default function ProjectCard({ title, description, techStack, image, link }) {
+export default function ProjectCard({ title, description, techStack, image, link, link2 }) {
   return (
     <article className="project">
       <div className="project__image">
@@ -16,6 +16,14 @@ export default function ProjectCard({ title, description, techStack, image, link
           rel="noopener noreferrer"
         >
           Visit website
+        </a>
+        <a
+          className="project__details"
+          href={link2}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit repository
         </a>
       </div>
     </article>

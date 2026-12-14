@@ -7,6 +7,7 @@ export const projects = [
     techStack: ["| React, Node.js, Postgresql, Vite, CSS, Vercel |"],
     image: "/projects/uvindex.png",
     link: "https://uv-index-tracker.vercel.app/",
+    link2: "https://github.com/GSS-99/uv-index-tracker"
   },
   {
     id: 2,
@@ -16,6 +17,7 @@ export const projects = [
     techStack: ["| HTML5, CSS3, JavaScript, jQuery, Vercel |"],
     image: "/projects/peterepeat.png",
     link: "https://pete-repeat.vercel.app/",
+    link2: "https://github.com/GSS-99/pete-repeat"
   },
   {
     id: 3,
@@ -24,5 +26,6 @@ export const projects = [
     techStack: ["| HTML5, Inline CSS3, Vercel |"],
     image: "/projects/saintclair.png",
     link: "https://saintclairstudios.vercel.app/",
+    link2:"https://github.com/GSS-99/SaintClairStudios"
   },
 ];
